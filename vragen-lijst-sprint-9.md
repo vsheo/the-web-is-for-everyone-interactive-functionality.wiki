@@ -6,6 +6,7 @@ Lerend vermogen
 3 punt: i got this
 
 Vragenlijst
+
 1.Ik kan uitleggen wat NodeJS is en waarvoor het gebruikt wordt
 NodeJS is API waarmee we javascript op de server kunnen uitvoeren
 2 punten
